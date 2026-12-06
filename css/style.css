@@ -1,5 +1,6 @@
 :root {
-  --dark:#172033;
+  --dark:#1546b0;
+  --non:color rgb(43, 178, 219);
 }
 * {
   box-sizing: border-box;
@@ -12,7 +13,7 @@ body {
   min-width: 1240px;
   font-family: Arial, Helvetica, sans-serif;
   color: var(--dark);
-  background-color: #ffffff;
+  background-color: var(--non)
 }
 a {
   color: inherit;
@@ -90,10 +91,10 @@ img {
   color: #3349bd;
 }
 .button--white:hover {
-  background-color: #cbd2df;
+  background-color: #2a6be5;
 }
 .button--white:active {
-  background-color: #dde2ef;
+  background-color: #002991;
 }
 .hero {
   background-color: #f5f7ff;
