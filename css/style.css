@@ -145,9 +145,23 @@ h1 {
   display: flex;
   gap: 14px;
 }
+.hero__actions {
+  transition: 0.5s;
+}
+.hero__actions a:hover {
+  color: #4057ca;
+} 
+.hero__actions a:active {
+  color: rgb(98, 98, 254);
+}
 .hero__image {
   width: 500px;
   height: 390px;
+}
+.hero__image:hover {
+  width: 600px;
+  height: 450px;
+  transition: 0.5s;
 }
 .benefits {
   padding: 82px 0;
@@ -253,6 +267,9 @@ h1 {
   margin: 0;
   color: #e9edff;
 }
+.button button--white:hover {
+  color: #5c7aff;
+}
 .footer {
   padding: 46px 0;
   background-color: #172033;
@@ -265,6 +282,13 @@ h1 {
 }
 .logo--footer {
   color: #ffffff;
+  transition: 0.3s;
+}
+.logo--footer:hover {
+  color: #4f6df5;
+}
+.logo--footer:active {
+  color: #3349bd;
 }
 .footer p {
   width: 320px;
@@ -275,8 +299,19 @@ h1 {
   flex-direction: column;
   gap: 10px;
 }
+.footer__contacts:hover a {
+  color: #4f6df5;
+}
+.footer__contacts:active {
+  color: #5c7aff;
+}
 .footer__contacts strong {
   color: #ffffff;
   margin-bottom: 4px;
 }
 /* Урок 6: адаптивные стили намеренно отсутствуют. */
+
+
+
+
+
